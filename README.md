@@ -1,2 +1,15 @@
-# One-Player-Snake
-A one-player Snake game written in C++
+# One-Player Snake Game
+
+使用 C++ 製作的單人貪吃蛇遊戲。
+
+## 功能
+
+- 支援單人遊玩
+- 食物隨機生成
+- 蛇身碰撞判定
+- 加速功能
+
+## 操作方式
+
+玩家：
+- 方向鍵控制
